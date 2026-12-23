@@ -23,6 +23,7 @@ They bring their expertise across multiple industrial domains like hospitality, 
             </p>
 
             <p className="text-lg leading-relaxed text-slate-600">
+              
               Products and services designed, developed or enhanced by them having been launched with commercial success both in the domestic and global markets.
             </p>
           </div>
