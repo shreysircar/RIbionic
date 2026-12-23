@@ -1,5 +1,3 @@
-import Footer from "@/components/layout/Footer";
-
 export default function ERPPrivacyPage() {
   return (
     <main className="bg-white min-h-screen">
@@ -188,8 +186,6 @@ processing commitments.
           </p>
         </div>
       </section>
-
-      <Footer />
     </main>
   );
 }
