@@ -173,11 +173,12 @@ export default function ERPPrivacyPage() {
           <h2 className="text-2xl font-bold text-slate-900">18. Contact and Applicable Law</h2>
 
           <p>Ribionic Solutions Private Limited </p>
-            <p>Registered Office: E-111, Sector 21, Noida - 201301, Uttar Pradesh </p>
-           <p>India Privacy and support email: support@ribionic.com </p>
-           <p>Corporate website: https://www.ribionic.com </p>
-           <p>ERP application: https://erp.ribionic.com </p>
-           <p> Ribionic is committed to handling personal information in accordance with applicable Indian law, including
+          <li>
+            <ul>Registered Office: E-111, Sector 21, Noida - 201301, Uttar Pradesh </ul>
+           <ul>India Privacy and support email: support@ribionic.com </ul>
+           <ul>Corporate website: https://www.ribionic.com </ul>
+           <ul>ERP application: https://erp.ribionic.com </ul></li>
+           <p>Ribionic is committed to handling personal information in accordance with applicable Indian law, including
 the Digital Personal Data Protection Act, 2023 and Digital Personal Data Protection Rules, 2025 as their respective provisions come into force, together with other applicable legal requirements. Nothing in this
 Policy excludes rights or duties that cannot lawfully be excluded.</p>
 <p>
