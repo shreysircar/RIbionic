@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
@@ -28,13 +29,21 @@ export default function ProductsHero() {
           </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
-<Link
-  href="/products/lekhajokha"
-  className="inline-flex items-center gap-2 rounded-xl bg-[#025a6a] px-6 py-3 font-medium text-white transition hover:bg-[#4a9eb3]"
->
-  Explore LekhaJokha
-  <ArrowRight size={18} />
-</Link>
+            <Link
+              href="https://erp.ribionic.com/"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#025a6a] px-6 py-3 font-medium text-white transition hover:bg-[#4a9eb3]"
+            >
+              Explore Ribionic ERP
+              <ArrowRight size={18} />
+            </Link>
+
+            <Link
+              href="/products/lekhajokha"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#025a6a] px-6 py-3 font-medium text-white transition hover:bg-[#4a9eb3]"
+            >
+              Explore LekhaJokha
+              <ArrowRight size={18} />
+            </Link>
           </div>
         </div>
       </div>

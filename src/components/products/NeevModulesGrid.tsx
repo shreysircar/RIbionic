@@ -1,26 +1,27 @@
+
 const modules = [
   {
-    name: "Neev Projects",
+    name: "Ribionic Projects",
     description:
       "Plan, track, and execute projects efficiently while maintaining visibility across teams, timelines, and deliverables.",
   },
   {
-    name: "Neev Finance",
+    name: "Ribionic Finance",
     description:
       "Manage financial operations, accounting workflows, and business performance from a unified platform.",
   },
   {
-    name: "Neev Expenses",
+    name: "Ribionic Expenses",
     description:
       "Capture, monitor, approve, and analyze expenses with streamlined workflows and reporting.",
   },
   {
-    name: "Neev SalesCRM",
+    name: "Ribionic SalesCRM",
     description:
       "Manage leads, opportunities, customer interactions, and sales pipelines to accelerate business growth.",
   },
   {
-    name: "Neev Intel",
+    name: "Ribionic Intel",
     description:
       "Transform business data into actionable insights through dashboards, analytics, and intelligent reporting.",
   },
@@ -32,7 +33,7 @@ export default function NeevModulesGrid() {
       <div className="mx-auto max-w-7xl px-6">
         <div className="max-w-3xl">
           <span className="text-sm font-medium uppercase tracking-[0.2em] text-[#4a9eb3]">
-            ERP Ecosystem
+            Ribionic ERP Ecosystem
           </span>
 
           <h2 className="mt-4 text-4xl font-bold text-white md:text-5xl">
@@ -40,9 +41,10 @@ export default function NeevModulesGrid() {
           </h2>
 
           <p className="mt-5 text-lg leading-relaxed text-slate-300">
-             ERP system is being developed as a connected ecosystem of business
-            applications. The initial suite focuses on finance, projects,
-            customer management, intelligence, and operational efficiency.
+            Ribionic's ERP brings together a connected ecosystem of business
+            applications. The platform offers integrated solutions for
+            finance, projects, customer management, intelligence, and
+            operational efficiency.
           </p>
         </div>
 
@@ -73,7 +75,7 @@ export default function NeevModulesGrid() {
                   font-bold
                 "
               >
-                N
+                R
               </div>
 
               <h3 className="text-xl font-semibold text-white">
@@ -110,14 +112,14 @@ export default function NeevModulesGrid() {
             </div>
 
             <h3 className="text-xl font-semibold text-white">
-              Future Modules
+              More Modules
             </h3>
 
             <p className="mt-4 leading-relaxed text-slate-400">
               Marketing, Service Management, Timesheets, Rentals,
               Procurement, Inventory Management, Supply Chain Management
-              and several other applications are planned as part of the
-              expanding ERP ecosystem.
+              and several other applications are part of the expanding
+              ERP ecosystem.
             </p>
           </div>
         </div>
