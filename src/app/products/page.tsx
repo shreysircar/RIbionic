@@ -9,10 +9,10 @@ export default function ProductsPage() {
   return (
     <main>
       <ProductsHero />
-      <LekhaJokhaSection />
       <NeevPlatformSection />
       <WhyNeev />
       <NeevModulesGrid />
+      <LekhaJokhaSection />
       <ProductsCTA />
     </main>
   );

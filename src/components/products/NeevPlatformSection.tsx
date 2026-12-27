@@ -1,14 +1,15 @@
+
 export default function NeevPlatformSection() {
   return (
     <section className="bg-slate-950 py-24">
       <div className="mx-auto max-w-7xl px-6">
         <div className="max-w-4xl">
           <span className="inline-flex rounded-full border border-amber-500/20 bg-amber-500/10 px-4 py-1 text-sm font-medium text-amber-400">
-            UNDER ACTIVE DEVELOPMENT
+            NOW LIVE
           </span>
 
           <h2 className="mt-5 text-4xl font-bold text-white md:text-5xl">
-           ERP Platform
+            ERP Platform
           </h2>
 
           <p className="mt-4 text-lg leading-relaxed text-slate-300">
@@ -16,7 +17,7 @@ export default function NeevPlatformSection() {
             Expense Management, Sales CRM, Marketing, Project Management,
             Intelligence, Work Management, Service Management, Timesheet,
             Rentals, Procurement, Inventory Management, Supply Chain
-            Management among several others which are planned.
+            Management among several others.
           </p>
 
           <p className="mt-6 text-lg leading-relaxed text-slate-300">
@@ -25,11 +26,6 @@ export default function NeevPlatformSection() {
             while maintaining affordability and operational simplicity.
           </p>
 
-          <p className="mt-6 text-lg leading-relaxed text-slate-300">
-            The platform is currently under active development and is planned
-            to be launched this financial year. It offers an alternative to
-            Odoo or Zoho for many areas of business operations and management.
-          </p>
         </div>
 
         {/* Highlights */}
@@ -63,7 +59,7 @@ export default function NeevPlatformSection() {
             {
               title: "ERP Alternative",
               description:
-                "A practical alternative to large ERP ecosystems for many operational areas.",
+                "A practical alternative for managing diverse business operations under one platform.",
             },
           ].map((item) => (
             <div
