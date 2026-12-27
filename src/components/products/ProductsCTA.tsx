@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
@@ -24,9 +25,10 @@ export default function ProductsCTA() {
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-slate-300">
             From LekhaJokha for personal productivity and document management
-            to the upcoming ERP Platform for enterprise operations, Ribionic
-            Solutions continues to build technology solutions that simplify,
-            streamline, and transform the way people and businesses work.
+            to Ribionic ERP for integrated business operations and enterprise
+            management, Ribionic Solutions continues to build technology
+            solutions that simplify, streamline, and transform the way people
+            and businesses work.
           </p>
 
           <div className="mt-10 flex flex-wrap justify-center gap-4">
@@ -45,6 +47,24 @@ export default function ProductsCTA() {
               "
             >
               Explore LekhaJokha
+              <ArrowRight size={18} />
+            </Link>
+
+            <Link
+              href="https://erp.ribionic.com/"
+              target="_blank"
+              className="
+                inline-flex items-center gap-2
+                rounded-xl
+                bg-[#025a6a]
+                px-6 py-3
+                font-medium
+                text-white
+                transition
+                hover:bg-[#4a9eb3]
+              "
+            >
+              Explore Ribionic ERP
               <ArrowRight size={18} />
             </Link>
 

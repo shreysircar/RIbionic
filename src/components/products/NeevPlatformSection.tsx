@@ -91,53 +91,29 @@ export default function NeevPlatformSection() {
 
        
 {/* ERP Links */}
-<div className="mt-12 flex flex-wrap gap-4">
+
+<div className="mt-10 flex flex-wrap gap-4">
   <Link
-    href="https://erp.ribionic.com/"
-    className="
-      inline-flex items-center justify-center gap-3
-      rounded-3xl
-      bg-[#4a9eb3]
-      px-8 py-5
-      text-xl font-semibold text-white
-      transition-all duration-300
-      hover:bg-[#5bb0c5]
-    "
+    href="https://erp.ribionic.com"
+    target="_blank"
+    className="inline-flex items-center gap-2 rounded-xl bg-[#025a6a] px-6 py-3 font-medium text-white transition hover:bg-[#4a9eb3]"
   >
     Visit Product
-    <ArrowRight size={22} />
+    <ArrowRight size={18} />
   </Link>
 
   <Link
     href="https://www.ribionic.com/privacy/erp"
-    className="
-      inline-flex items-center justify-center
-      rounded-3xl
-      border-2 border-[#315363]
-      bg-[#172a3b]
-      px-8 py-5
-      text-xl font-semibold text-[#4a9eb3]
-      transition-all duration-300
-      hover:border-[#4a9eb3]
-      hover:bg-[#203b4d]
-    "
+    target="_blank"
+    className="inline-flex items-center gap-2 rounded-xl border border-[#4a9eb3]/30 bg-[#4a9eb3]/10 px-6 py-3 font-medium text-[#4a9eb3] transition hover:bg-[#4a9eb3]/20"
   >
     Privacy Policy
   </Link>
 
   <Link
     href="https://www.ribionic.com/terms/erp"
-    className="
-      inline-flex items-center justify-center
-      rounded-3xl
-      border-2 border-[#315363]
-      bg-[#172a3b]
-      px-8 py-5
-      text-xl font-semibold text-[#4a9eb3]
-      transition-all duration-300
-      hover:border-[#4a9eb3]
-      hover:bg-[#203b4d]
-    "
+    target="_blank"
+    className="inline-flex items-center gap-2 rounded-xl border border-[#4a9eb3]/30 bg-[#4a9eb3]/10 px-6 py-3 font-medium text-[#4a9eb3] transition hover:bg-[#4a9eb3]/20"
   >
     Terms of Service
   </Link>
