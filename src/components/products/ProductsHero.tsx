@@ -7,7 +7,7 @@ export default function ProductsHero() {
     <section className="relative overflow-hidden bg-slate-950">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(74,158,179,0.15),transparent_60%)]" />
 
-      <div className="relative mx-auto max-w-7xl px-6 py-28 lg:py-36">
+      <div className="relative mx-auto max-w-7xl px-6 pt-28 pb-12 lg:pt-36 lg:pb-16">
         <div className="max-w-4xl">
           <span className="inline-flex rounded-full border border-[#4a9eb3]/30 bg-[#4a9eb3]/10 px-4 py-1 text-sm font-medium text-[#4a9eb3]">
             PRODUCTS & PLATFORMS

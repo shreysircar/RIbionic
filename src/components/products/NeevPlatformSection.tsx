@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 
 export default function NeevPlatformSection() {
   return (
-    <section className="bg-slate-950 py-24">
+    <section className="bg-slate-950 pt-12 pb-24">
       <div className="mx-auto max-w-7xl px-6">
         <div className="max-w-4xl">
           <span className="inline-flex rounded-full border border-green-500/20 bg-green-500/10 px-4 py-1 text-sm font-medium text-green-400">
@@ -68,7 +68,7 @@ export default function NeevPlatformSection() {
               key={item.title}
               className="
                 rounded-2xl
-                border border-[#315363]
+                border border-slate-800
                 bg-slate-900
                 p-6
                 transition-all
