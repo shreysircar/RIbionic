@@ -1,12 +1,12 @@
 
 export default function NeevPlatformSection() {
   return (
-    <section className="bg-[#0b1c27] py-24">
+    <section className="bg-slate-950 py-24">
       <div className="mx-auto max-w-7xl px-6">
         <div className="max-w-4xl">
-          <span className="inline-flex rounded-full border border-[#4a9eb3]/40 bg-[#4a9eb3]/15 px-4 py-1 text-sm font-medium text-[#72c2d4]">
-            LIVE NOW
-          </span>
+        <span className="inline-flex rounded-full border border-green-500/20 bg-green-500/10 px-4 py-1 text-sm font-medium text-green-400">
+              LIVE NOW
+            </span>
 
           <h2 className="mt-5 text-4xl font-bold text-white md:text-5xl">
             ERP Platform
