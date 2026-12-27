@@ -23,7 +23,7 @@ export default function LekhaJokhaSection() {
           {/* Left Content */}
           <div>
             <span className="inline-flex rounded-full border border-green-500/20 bg-green-500/10 px-4 py-1 text-sm font-medium text-green-400">
-              LIVE PRODUCT
+              LIVE NOW
             </span>
 
             <h2 className="mt-5 text-4xl font-bold text-white">

@@ -1,18 +1,18 @@
 
 export default function NeevPlatformSection() {
   return (
-    <section className="bg-slate-950 py-24">
+    <section className="bg-[#0b1c27] py-24">
       <div className="mx-auto max-w-7xl px-6">
         <div className="max-w-4xl">
-          <span className="inline-flex rounded-full border border-amber-500/20 bg-amber-500/10 px-4 py-1 text-sm font-medium text-amber-400">
-            NOW LIVE
+          <span className="inline-flex rounded-full border border-[#4a9eb3]/40 bg-[#4a9eb3]/15 px-4 py-1 text-sm font-medium text-[#72c2d4]">
+            LIVE NOW
           </span>
 
           <h2 className="mt-5 text-4xl font-bold text-white md:text-5xl">
             ERP Platform
           </h2>
 
-          <p className="mt-4 text-lg leading-relaxed text-slate-300">
+          <p className="mt-4 text-lg leading-relaxed text-slate-200">
             The platform offers a bundle of applications for Finance,
             Expense Management, Sales CRM, Marketing, Project Management,
             Intelligence, Work Management, Service Management, Timesheet,
@@ -20,7 +20,7 @@ export default function NeevPlatformSection() {
             Management among several others.
           </p>
 
-          <p className="mt-6 text-lg leading-relaxed text-slate-300">
+          <p className="mt-6 text-lg leading-relaxed text-slate-200">
             The ease of interaction with the apps makes it an ideal platform
             for any organization of any scale, from MSMEs to Enterprises,
             while maintaining affordability and operational simplicity.
@@ -66,12 +66,13 @@ export default function NeevPlatformSection() {
               key={item.title}
               className="
                 rounded-2xl
-                border border-slate-800
-                bg-slate-900
+                border border-[#315363]
+                bg-[#122b38]
                 p-6
                 transition-all
                 duration-300
-                hover:border-[#4a9eb3]/40
+                hover:border-[#4a9eb3]
+                hover:bg-[#173746]
                 hover:-translate-y-1
               "
             >
@@ -79,7 +80,7 @@ export default function NeevPlatformSection() {
                 {item.title}
               </h3>
 
-              <p className="mt-3 text-sm leading-relaxed text-slate-400">
+              <p className="mt-3 text-sm leading-relaxed text-slate-300">
                 {item.description}
               </p>
             </div>
