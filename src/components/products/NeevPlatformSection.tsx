@@ -1,12 +1,15 @@
 
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+
 export default function NeevPlatformSection() {
   return (
     <section className="bg-slate-950 py-24">
       <div className="mx-auto max-w-7xl px-6">
         <div className="max-w-4xl">
-        <span className="inline-flex rounded-full border border-green-500/20 bg-green-500/10 px-4 py-1 text-sm font-medium text-green-400">
-              LIVE NOW
-            </span>
+          <span className="inline-flex rounded-full border border-green-500/20 bg-green-500/10 px-4 py-1 text-sm font-medium text-green-400">
+            LIVE NOW
+          </span>
 
           <h2 className="mt-5 text-4xl font-bold text-white md:text-5xl">
             ERP Platform
@@ -25,7 +28,6 @@ export default function NeevPlatformSection() {
             for any organization of any scale, from MSMEs to Enterprises,
             while maintaining affordability and operational simplicity.
           </p>
-
         </div>
 
         {/* Highlights */}
@@ -85,6 +87,31 @@ export default function NeevPlatformSection() {
               </p>
             </div>
           ))}
+        </div>
+
+        {/* ERP Links */}
+        <div className="mt-12 flex flex-wrap items-center gap-6">
+          <Link
+            href="https://erp.ribionic.com/"
+            className="inline-flex items-center gap-2 rounded-xl bg-[#025a6a] px-6 py-3 font-medium text-white transition hover:bg-[#4a9eb3]"
+          >
+            Explore Ribionic ERP
+            <ArrowRight size={18} />
+          </Link>
+
+          <Link
+            href="https://www.ribionic.com/privacy/erp"
+            className="text-sm font-medium text-slate-300 transition hover:text-[#4a9eb3]"
+          >
+            Privacy Policy
+          </Link>
+
+          <Link
+            href="https://www.ribionic.com/terms/erp"
+            className="text-sm font-medium text-slate-300 transition hover:text-[#4a9eb3]"
+          >
+            Terms of Service
+          </Link>
         </div>
       </div>
     </section>
